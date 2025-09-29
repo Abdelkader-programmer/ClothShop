@@ -1,0 +1,173 @@
+@import url('https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Archivo+Black&family=Boldonse&family=Cairo:wght@200..1000&family=Caprasimo&family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=DM+Serif+Text:ital@0;1&family=Dancing+Script:wght@400..700&family=Delius&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Lalezar&family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Odibee+Sans&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Playwrite+AU+NSW:wght@100..400&family=Reem+Kufi+Fun:wght@400..700&family=Saira:ital,wght@0,100..900;1,100..900&family=Sevillana&family=Story+Script&family=Teko:wght@300..700&family=Tektur:wght@400..900&family=WDXL+Lubrifont+JP+N&family=WDXL+Lubrifont+SC&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Archivo+Black&family=Boldonse&family=Cairo:wght@200..1000&family=Caprasimo&family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=DM+Serif+Text:ital@0;1&family=Dancing+Script:wght@400..700&family=Delius&family=Epunda+Slab:ital,wght@0,300..900;1,300..900&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Lalezar&family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Odibee+Sans&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Playwrite+AU+NSW:wght@100..400&family=Reem+Kufi+Fun:wght@400..700&family=Saira:ital,wght@0,100..900;1,100..900&family=Sevillana&family=Story+Script&family=Teko:wght@300..700&family=Tektur:wght@400..900&family=WDXL+Lubrifont+JP+N&family=WDXL+Lubrifont+SC&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Archivo+Black&family=Boldonse&family=Cairo:wght@200..1000&family=Caprasimo&family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=DM+Serif+Text:ital@0;1&family=Dancing+Script:wght@400..700&family=Delius&family=Epunda+Slab:ital,wght@0,300..900;1,300..900&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Lalezar&family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Odibee+Sans&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Playwrite+AU+NSW:wght@100..400&family=Reem+Kufi+Fun:wght@400..700&family=Saira:ital,wght@0,100..900;1,100..900&family=Sevillana&family=Story+Script&family=Teko:wght@300..700&family=Tektur:wght@400..900&family=WDXL+Lubrifont+JP+N&family=WDXL+Lubrifont+SC&display=swap');
+
+/* 
+    font-family: "Font Awesome 6 Free";
+    content: "\f249";
+    font-weight: 900; 
+    margin-right: 10px;
+    color: #9abc20;
+*/
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+#cart{
+    box-shadow: 0px 0px 2px 6px black;
+    animation: shad 1.5s infinite;
+}
+@keyframes shad {
+    0%{
+        box-shadow: 0px 0px 0px 0px black;
+    }
+    20%{
+        box-shadow: 0px 0px 2px 2px black;
+    }
+    40%{
+        box-shadow: 0px 0px 2px 4px black;
+    }
+    60%{
+        box-shadow: 0px 0px 2px 6px black;
+    }
+    80%{
+        box-shadow: 0px 0px 2px 8px black;
+    }
+    100%{
+        box-shadow: 0px 0px 10px 8px black;
+    }
+}
+
+#present{
+    animation: present  2s infinite;
+}
+@keyframes present {
+    0%{
+        transform: translateY(0px);
+    }
+    25%{
+        transform: translateY(20px);
+    }
+    50%{
+        transform: translateY(0px);
+    }
+    75%{
+        transform: translateY(20px);
+    }
+    100%{
+        transform: translateY(0px);
+    }
+}
+
+#gift::after{
+    font-family: "Font Awesome 6 Free";
+    content: "\f06b";
+    font-weight: 900; 
+    margin-left: 10px;
+    color: red;
+}
+
+#com::after{
+    font-family: "Font Awesome 6 Free";
+    content: "\f1e4";
+    font-weight: 900; 
+    margin-left: 10px;
+    color: red;
+}
+
+#model{
+    animation: model  2s infinite;
+}
+@keyframes model {
+    0%{
+        transform: translateY(0px);
+    }
+    25%{
+        transform: translateY(-10px);
+    }
+    50%{
+        transform: translateY(0px);
+    }
+    75%{
+        transform: translateY(-10px);
+    }
+    100%{
+        transform: translateY(0px);
+    }
+}
+
+#loading{
+    visibility: hidden;
+    animation: load  2s 1;
+}
+@keyframes load {
+    from{
+        visibility: visible;
+    }
+    to{
+        visibility: hidden;
+    }
+}
+
+#loading2{
+    animation: loading  2s 1;
+}
+@keyframes loading {
+    from{
+        transform: rotateY(0deg);
+    }
+    to{
+        transform: rotateY(360deg);
+    }
+}
+
+#part1{
+    animation: part1;
+    animation-timeline: view();
+    animation-range: entry 0 cover 10% ;
+}
+@keyframes part1 {
+    from{
+        transform: scale(0);
+    }
+    to{
+        transform: scale(1);
+    }
+}
+
+#sic2{
+    animation: sic2;
+    animation-timeline: view();
+    animation-range: entry 0 cover 10% ;
+}
+@keyframes sic2 {
+    from{
+        filter: blur(10px);
+    }
+    to{
+        filter: blur(0px);
+    }
+}
+
+#part2{
+    animation: part1;
+    animation-timeline: view();
+    animation-range: entry 0 cover 10% ;
+}
+@keyframes part1 {
+    from{
+        transform: scale(0);
+    }
+    to{
+        transform: scale(1);
+    }
+}
+
+.rotate{
+    rotate: 90deg;
+}
+.rotate2{
+    rotate: 90deg;
+}

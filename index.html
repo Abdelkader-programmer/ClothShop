@@ -1,0 +1,1229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ModeLuxe-Shop</title>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link href="https://unpkg.com/webkul-micron@1.1.6/dist/css/micron.min.css" type="text/css" rel="stylesheet">
+    <script src="https://unpkg.com/webkul-micron@1.1.6/dist/script/micron.min.js" type="text/javascript"></script>
+    <script src="https://cdn.tailwindcss.com/3.3.0"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./all.min.css">
+    <link rel="icon" href="./image/title_chop.png">
+    <link rel="stylesheet" href="./man.css">
+    <link rel="stylesheet" href="./css/owl.carousel.css">
+    <link rel="stylesheet" href="./css/owl.carousel.min.css">
+    <link rel="stylesheet" href="./css/owl.theme.default.css">
+</head>
+<body>
+    <!-- loading page -->
+    <section>
+        <div class="w-full h-[100vh] bg-[#efeae4] z-50 flex justify-center items-center fixed top-0" id="loading">
+            <div class="w-[50%] flex gap-3 justify-center" id="loading2">
+                <img src="./image/logo_shop.png" alt="" class="w-[55px] h-[55px]" id="img1">
+                <h1 class="text-5xl font-normal" style="  font-family: 'Story Script', sans-serif;">ModeLuxe</h1>
+            </div>
+        </div>
+    </section>
+    <!-- end loading page -->
+
+    <header class="w-[95%] p-2 bg-[#efeae4] m-auto rounded-full mt-3 border-x-4 border-y-2 border-black">
+        <div class="w-[95%] flex gap-3 justify-center">
+            <img src="./image/logo_shop.png" alt="" class="w-[55px] h-[55px]" id="img1">
+            <h1 class="text-5xl font-normal" style="  font-family: 'Story Script', sans-serif;">ModeLuxe</h1>
+        </div>
+        <div class="w-[95%] text-center mt-3 p-2">
+            <a href="#" class="focus:text-blue-500"><i id="cart" class="fa-solid fa-cart-plus w-[35px] h-[35px] p-2 bg-white rounded-full"></i></a>
+        </div>
+    </header>
+
+    <section class="w-full p-2 bg-[#ffffff] mt-10 border-b-4 border-black">
+        <div class="w-full grid lg:grid-cols-2 md:grid-cols-2 sm:grid-cols-1">
+            <div class="w-full m-auto grid items-center">
+                <img id="model" src="./image/bg_man.jpg" alt="" class="w-[90%] h-[550px] m-auto">
+            </div>
+            <div class="w-full text-center">
+                <div class="w-[80%] p-3 text-3xl bg-[#efeae4] m-auto rounded-full mt-8 border-x-4 border-y-2 border-black" style="  font-family: 'Story Script', sans-serif;">Cloth Shop ModeLuxe</div>
+                <div>
+                    <p class="w-[75%] m-auto text-2xl mt-8" style="  font-family: 'Epunda Slab', serif;">We have in the <span class="text-3xl" style="  font-family: 'Story Script', sans-serif;" id="brand"> ModeLuxe</span> all clothes for people and here the quality and material are excellent.</p>
+                    <p class="text-3xl mt-3" style="  font-family: 'Story Script', sans-serif;" >And ongoing offers</p>
+                </div>
+                <div>
+                    <a href="#sicPresent">
+                        <div class="w-[80%] bg-[#efeae4] m-auto text-center p-2 mt-5 border-x-4 border-y-2 border-black rounded-full">
+                            <p class="text-2xl" style="  font-family: 'Epunda Slab', serif;" id="gift">Present</p>
+                        </div>
+                    </a>
+                    <a href="#sic1">
+                        <div class="w-[80%] bg-[#efeae4] m-auto text-center p-2 mt-5 border-x-4 border-y-2 border-black rounded-full">
+                            <p class="text-2xl" style="  font-family: 'Epunda Slab', serif;"><span class="text-red-600" style="  font-family: 'Story Script', sans-serif;">10%</span> off offer</p>
+                        </div>
+                    </a>
+                    <a href="#sic2">
+                        <div class="w-[80%] bg-[#efeae4] m-auto text-center p-2 mt-5 border-x-4 border-y-2 border-black rounded-full">
+                            <p class="text-2xl" style="  font-family: 'Epunda Slab', serif;">Available Products</p>
+                        </div>
+                    </a>
+                    <a href="#sic3">
+                        <div class="w-[80%] bg-[#efeae4] m-auto text-center p-2 mt-5 border-x-4 border-y-2 border-black rounded-full">
+                            <p class="text-2xl" style="  font-family: 'Epunda Slab', serif;"><span class="text-red-600" style="  font-family: 'Story Script', sans-serif;">50%</span> off offer</p>
+                        </div>
+                    </a>
+                    <a href="#BOX4">
+                        <div class="w-[80%] bg-[#efeae4] m-auto text-center p-2 mt-5 border-x-4 border-y-2 border-black rounded-full">
+                            <p class="text-2xl" style="  font-family: 'Epunda Slab', serif;" id="com">communication</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- presents -->
+    <section class="w-full mt-[100px] p-5 bg-[#efeae4]" id="sicPresent">
+        <h1 class="text-black text-3xl text-center" style="  font-family: 'Story Script', sans-serif;">Your Present</h1>
+        <div class="w-full grid lg:grid-cols-2 md:grid-cols-1 sm:grid-cols-1 p-1 mt-10">
+            <div class="mt-[30px] w-[70%] m-auto" id="animi1">
+                <p class="text-2xl font-medium text-center" style="  font-family: 'Epunda Slab', serif;">Click to get the present</p>
+                <img src="./image/present.png" alt="present" class="w-[100%] mt-5 h-[500px] m-auto cursor-pointer" id="present">
+            </div>
+            <div class="w-full mt-[30px]" id="animi2">
+                <video src="./video/Pinterest.mp4" class="w-full h-[600px]" muted autoplay loop></video>
+            </div>
+        </div>
+    </section>
+
+    <section class="w-full bg-black bg-opacity-80 fixed top-0 hidden z-30 p-5 overflow-y-auto" id="geng">
+        <h1 class="text-white text-3xl text-center" style="  font-family: 'Story Script', sans-serif;"> Are you ....</h1>
+        <div class="w-full m-auto text-center mt-2">
+            <button class="bg-transparent m-auto" id="hideGing"><i class="fa-solid fa-repeat w-[30px] h-[30px] text-white"></i></button>
+        </div>
+        <div class="w-full h-[85vh]  grid items-center">
+            <div class="w-full grid lg:grid-cols-2 md:grid-cols-1 sm:grid-cols-1 p-2">
+                <div class="w-full">
+                    <div class="w-full">
+                        <div class="w-full">
+                            <div class="w-full cursor-pointer p-2" id="man">
+                                <img src="./image/logo_men.png" alt="" class="w-[200px] h-[200px] m-auto">
+                                <div class="w-[50%] m-auto">
+                                    <p class="text-3xl font-medium text-center p-3 bg-black text-white border-2 border-white rounded-lg" style="  font-family: 'Epunda Slab', serif;">Man</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="w-full mt-5">
+                            <div class="w-full cursor-pointer p-2" id="woman">
+                                <img src="./image/logo_women.png" alt="" class="w-[200px] h-[200px] m-auto">
+                                <div class="w-[50%] m-auto">
+                                    <p class="text-3xl font-medium text-center p-3 bg-black text-white border-2 border-white rounded-lg" style="  font-family: 'Epunda Slab', serif;">Woman</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full m-auto">
+                    <div class="w-full">
+                        <div class="w-full mt-5">
+                            <div class="w-full cursor-pointer p-2" id="boy">
+                                <img src="./image/logo_boy.png" alt="" class="w-[200px] h-[200px] m-auto">
+                                <div class="w-[50%] m-auto">
+                                    <p class="text-3xl font-medium text-center p-3 bg-black text-white border-2 border-white rounded-lg" style="  font-family: 'Epunda Slab', serif;">Boy</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="w-full mt-5">
+                            <div class="w-full cursor-pointer p-2" id="girl">
+                                <img src="./image/logo_girl.png" alt="" class="w-[200px] h-[200px] m-auto">
+                                <div class="w-[50%] m-auto">
+                                    <p class="text-3xl font-medium text-center p-3 bg-black text-white border-2 border-white rounded-lg" style="  font-family: 'Epunda Slab', serif;">Girl</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+        <!-- gen present man -->
+    <section class="w-full bg-black bg-opacity-90 hidden fixed top-0  z-40 p-5 overflow-y-auto" id="gengPresentMan">
+        <div class="w-full h-[95vh]  grid items-center" >
+            <div class="w-full grid lg:grid-cols-3 md:grid-cols-3 sm:grid-cols-1 p-2">
+                <div class="w-full"></div>
+                <div class="w-full m-auto">
+                    <div class="w-full grid items-center p-2">
+                        <div class="w-full m-auto text-center mt-2">
+                            <button class="bg-transparent m-auto" id="hidegengPresentMan"><i class="fa-solid fa-repeat w-[30px] h-[30px] text-white"></i></button>
+                        </div>
+                        <label for="inp" class="text-white text-3xl text-center" style="  font-family: 'Story Script', sans-serif;">Enter Your Name</label><br>
+                        <input type="text" id="inp" class="w-[90%] p-2 text-center outline-none rounded-xl focus:border-4 border-blue-500 m-auto" style="  font-family: 'Epunda Slab', serif;" placeholder="Your-Name"><br>
+                        <button  class="w-[150px] p-2 border-2 border-blue-500 rounded-lg text-white bg-black m-auto" data-micron="shake" id="get">Done</button>
+                        <div class="w-full text-center mt-5 hidden" id="presentForYou">
+                            <h1 style="  font-family: 'Epunda Slab', serif;" class="text-white mt-5 text-2xl">Your gift, <span id="name"></span></h1><br>
+                            <img src="./image/mod_man.png" alt="" class="w-[90%] h-[650px] m-auto rounded-2xl">
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- gen present Women -->
+    <section class="w-full bg-black bg-opacity-90 hidden  fixed top-0  z-40 p-5 overflow-y-auto" id="gengPresentWoman">
+        <div class="w-full h-[95vh]  grid items-center" >
+            <div class="w-full grid lg:grid-cols-3 md:grid-cols-3 sm:grid-cols-1 p-2">
+                <div class="w-full"></div>
+                <div class="w-full m-auto">
+                    <div class="w-full grid items-center p-2">
+                        <div class="w-full m-auto text-center mt-2">
+                            <button class="bg-transparent m-auto" id="hidegengPresentWoman"><i class="fa-solid fa-repeat w-[30px] h-[30px] text-white"></i></button>
+                        </div>
+                        <label for="inp" class="text-white text-3xl text-center" style="  font-family: 'Story Script', sans-serif;">Enter Your Name</label><br>
+                        <input type="text" id="inp2" class="w-[90%] p-2 text-center outline-none rounded-xl focus:border-4 border-blue-500 m-auto" style="  font-family: 'Epunda Slab', serif;" placeholder="Your-Name"><br>
+                        <button  class="w-[150px] p-2 border-2 border-blue-500 rounded-lg text-white bg-black m-auto" data-micron="shake" id="get2">Done</button>
+                        <div class="w-full text-center mt-5 hidden" id="presentForYou2">
+                            <h1 style="  font-family: 'Epunda Slab', serif;" class="text-white mt-5 text-2xl">Your gift, <span id="name2"></span></h1><br>
+                            <img src="./image/mod_women.png" alt="" class="w-[90%] h-[650px] m-auto rounded-2xl">
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- gen present Boy -->
+    <section class="w-full bg-black bg-opacity-90 hidden  fixed top-0  z-40 p-5 overflow-y-auto" id="gengPresentBoy">
+        <div class="w-full h-[95vh]  grid items-center" >
+            <div class="w-full grid lg:grid-cols-3 md:grid-cols-3 sm:grid-cols-1 p-2">
+                <div class="w-full"></div>
+                <div class="w-full m-auto">
+                    <div class="w-full grid items-center p-2">
+                        <div class="w-full m-auto text-center mt-2">
+                            <button class="bg-transparent m-auto" id="hidegengPresentBoy"><i class="fa-solid fa-repeat w-[30px] h-[30px] text-white"></i></button>
+                        </div>
+                        <label for="inp" class="text-white text-3xl text-center" style="  font-family: 'Story Script', sans-serif;">Enter Your Name</label><br>
+                        <input type="text" id="inp3" class="w-[90%] p-2 text-center outline-none rounded-xl focus:border-4 border-blue-500 m-auto" style="  font-family: 'Epunda Slab', serif;" placeholder="Your-Name"><br>
+                        <button  class="w-[150px] p-2 border-2 border-blue-500 rounded-lg text-white bg-black m-auto" data-micron="shake" id="get3">Done</button>
+                        <div class="w-full text-center mt-5 hidden" id="presentForYou3">
+                            <h1 style="  font-family: 'Epunda Slab', serif;" class="text-white mt-5 text-2xl">Your gift, <span id="name3"></span></h1><br>
+                            <img src="./image/mod_boy.png" alt="" class="w-[90%] h-[550px] m-auto rounded-2xl">
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- gen present girl -->
+    <section class="w-full bg-black bg-opacity-90 hidden  fixed top-0  z-40 p-5 overflow-y-auto" id="gengPresentGirl">
+        <div class="w-full h-[95vh]  grid items-center" >
+            <div class="w-full grid lg:grid-cols-3 md:grid-cols-3 sm:grid-cols-1 p-2">
+                <div class="w-full"></div>
+                <div class="w-full m-auto">
+                    <div class="w-full grid items-center p-2">
+                        <div class="w-full m-auto text-center mt-2">
+                            <button class="bg-transparent m-auto" id="hidegengPresentGirl"><i class="fa-solid fa-repeat w-[30px] h-[30px] text-white"></i></button>
+                        </div>
+                        <label for="inp" class="text-white text-3xl text-center" style="  font-family: 'Story Script', sans-serif;">Enter Your Name</label><br>
+                        <input type="text" id="inp4" class="w-[90%] p-2 text-center outline-none rounded-xl focus:border-4 border-blue-500 m-auto" style="  font-family: 'Epunda Slab', serif;" placeholder="Your-Name"><br>
+                        <button  class="w-[150px] p-2 border-2 border-blue-500 rounded-lg text-white bg-black m-auto" data-micron="shake" id="get4">Done</button>
+                        <div class="w-full text-center mt-5 hidden" id="presentForYou4">
+                            <h1 style="  font-family: 'Epunda Slab', serif;" class="text-white mt-5 text-2xl">Your gift, <span id="name4"></span></h1><br>
+                            <img src="./image/mod_girl.png" alt="" class="w-[90%] h-[600px] m-auto rounded-2xl">
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full"></div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- offer 10% -->
+    <section class=" mt-20" id="sic1">
+        <div class="w-full grid lg:grid-cols-3 md:grid-cols-3 sm:grid-cols-1">
+            <div class="w-full"></div>
+            <div class="w-full flex justify-center">
+                <img src="./image/offer10.png" alt="" class="w-[80%] h-[300px]" id="model">
+            </div>
+            <div class="w-full"></div>
+        </div>
+    </section>
+    <section class="w-full p-2 bg-[#efeae4] mt-20" id="part1">
+        <div class="w-full text-center mt-2">
+            <p class="text-3xl" style="  font-family: 'Epunda Slab', serif;"><span class="text-red-600" style="  font-family: 'Story Script', sans-serif;">10%</span> off offer</p>
+            <p class="text-3xl" style="  font-family: 'Epunda Slab', serif;">This offer is available daily for the first five customers only.</p>
+            <div>
+                <p class="text-3xl" style="  font-family: 'Epunda Slab', serif;">client : <span class="text-red-600" id="acount">0</span></p>
+            </div>
+        </div>
+        <div class="w-full grid lg:grid-cols-4 md:grid-cols-2 sm:grid-cols-1">
+            <!-- man -->
+            <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_man/a1_10.jpg" alt="" class="w-full h-[450px]">
+                <div class="text-center p-5">
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Hoodie</p>
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">450$ <span><del class="text-red-600"> 500$</del></span></p>
+                    <div class=" mt-5 flex gap-3 justify-center">
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                    </div>
+                    <button id="buy1" data-micron="flicker" class="buy1 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                </div>
+            </div>
+            <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_man/a2_10.jpg" alt="" class="w-full h-[450px]">
+                <div class="text-center p-5">
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Hoodie</p>
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">450$ <span><del class="text-red-600"> 500$</del></span></p>
+                    <div class=" mt-5 flex gap-3 justify-center">
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                    </div>
+                    <button id="buy1" data-micron="flicker" class="buy1 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                </div>
+            </div>
+            <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_man/a7_10.jpg" alt="" class="w-full h-[450px]">
+                <div class="text-center p-5">
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Trousers</p>
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">450$ <span><del class="text-red-600"> 500$</del></span></p>
+                    <div class=" mt-5 flex gap-3 justify-center">
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                    </div>
+                    <button id="buy1" data-micron="flicker" class="buy1 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                </div>
+            </div>
+            <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_man/a8_10.jpg" alt="" class="w-full h-[450px]">
+                <div class="text-center p-5">
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Trousers</p>
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">450$ <span><del class="text-red-600"> 500$</del></span></p>
+                    <div class=" mt-5 flex gap-3 justify-center">
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                    </div>
+                    <button id="buy1" data-micron="flicker" class="buy1 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                </div>
+            </div>
+            <!-- women -->
+            <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_woman/1_10.jpg" alt="" class="w-full h-[450px]">
+                <div class="text-center p-5">
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Women's long coat</p>
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">450$ <span><del class="text-red-600"> 500$</del></span></p>
+                    <div class=" mt-5 flex gap-3 justify-center">
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                    </div>
+                    <button id="buy1" data-micron="flicker" class="buy1 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                </div>
+            </div>
+            <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_woman/2_10.jpg" alt="" class="w-full h-[450px]">
+                <div class="text-center p-5">
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Women's long coat</p>
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">450$ <span><del class="text-red-600"> 500$</del></span></p>
+                    <div class=" mt-5 flex gap-3 justify-center">
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                    </div>
+                    <button id="buy1" data-micron="flicker" class="buy1 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                </div>
+            </div>
+            <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_woman/4_10.jpg" alt="" class="w-full h-[450px]">
+                <div class="text-center p-5">
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Women's shirt</p>
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">360$ <span><del class="text-red-600"> 400$</del></span></p>
+                    <div class=" mt-5 flex gap-3 justify-center">
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                    </div>
+                    <button id="buy1" data-micron="flicker" class="buy1 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                </div>
+            </div>
+            <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_woman/6_10.jpg" alt="" class="w-full h-[450px]">
+                <div class="text-center p-5">
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Women's shirt</p>
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">270$ <span><del class="text-red-600"> 300$</del></span></p>
+                    <div class=" mt-5 flex gap-3 justify-center">
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                    </div>
+                    <button id="buy1" data-micron="flicker" class="buy1 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                </div>
+            </div>
+            <!-- kids -->
+            <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_kids/k1_10.jpg" alt="" class="w-full h-[450px]">
+                <div class="text-center p-5">
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">T-Shirt</p>
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">450$ <span><del class="text-red-600"> 500$</del></span></p>
+                    <div class=" mt-5 flex gap-3 justify-center">
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                    </div>
+                    <button id="buy1" data-micron="flicker" class="buy1 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                </div>
+            </div>
+            <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_kids/k4_10.jpg" alt="" class="w-full h-[450px]">
+                <div class="text-center p-5">
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Trousers</p>
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">360$ <span><del class="text-red-600"> 400$</del></span></p>
+                    <div class=" mt-5 flex gap-3 justify-center">
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                    </div>
+                    <button id="buy1" data-micron="flicker" class="buy1 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                </div>
+            </div>
+            <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_kids/k5_10.jpg" alt="" class="w-full h-[450px]">
+                <div class="text-center p-5">
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">T-Shirt</p>
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">450$ <span><del class="text-red-600"> 500$</del></span></p>
+                    <div class=" mt-5 flex gap-3 justify-center">
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                    </div>
+                    <button id="buy1" data-micron="flicker" class="buy1 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                </div>
+            </div>
+            <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_kids/k8_10.jpg" alt="" class="w-full h-[450px]">
+                <div class="text-center p-5">
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Trousers</p>
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">450$ <span><del class="text-red-600"> 500$</del></span></p>
+                    <div class=" mt-5 flex gap-3 justify-center">
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                    </div>
+                    <button id="buy1" data-micron="flicker" class="buy1 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="w-full p-2 bg-[#efeae4] mt-20" id="sic2">
+        <div class="w-full text-center mt-2">
+            <p class="text-3xl" style="  font-family: 'Epunda Slab', serif;">Available Products</p>
+            <p class="text-3xl" style="  font-family: 'Epunda Slab', serif;">If your purchase exceeds five items, you will receive a <span class="text-red-600" style="  font-family: 'Story Script', sans-serif;">50%</span> discount on each item.</p>
+            <div>
+                <p class="text-3xl" style="  font-family: 'Epunda Slab', serif;">Purchases : <span class="text-red-600" id="acount2">0</span></p>
+            </div>
+        </div>
+
+        <!-- shirt -->
+        <div class="w-full grid lg:grid-cols-4 md:grid-cols-2 sm:grid-cols-1">
+            <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_man/av 1.jpg" alt="" class="w-full h-[450px]">
+                <div class="text-center p-5">
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Shirt</p>
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">500$</p>
+                    <div class=" mt-5 flex gap-3 justify-center">
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                    </div>
+                    <button id="buy1" data-micron="flicker" class="buy2 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                </div>
+            </div>
+            <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_kids/s 2.jpg" alt="" class="w-full h-[450px]">
+                <div class="text-center p-5">
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Shirt</p>
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">600$</p>
+                    <div class=" mt-5 flex gap-3 justify-center">
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                    </div>
+                    <button id="buy1" data-micron="flicker" class="buy2 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                </div>
+            </div>
+            <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_woman/a1.jpg" alt="" class="w-full h-[450px]">
+                <div class="text-center p-5">
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Women's shirt</p>
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">500$</p>
+                    <div class=" mt-5 flex gap-3 justify-center">
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                    </div>
+                    <button id="buy1" data-micron="flicker" class="buy2 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                </div>
+            </div>
+            <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_woman/a2.jpg" alt="" class="w-full h-[450px]">
+                <div class="text-center p-5">
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Women's shirt</p>
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">600$</p>
+                    <div class=" mt-5 flex gap-3 justify-center">
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                    </div>
+                    <button id="buy1" data-micron="flicker" class="buy2 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                </div>
+            </div>
+        </div>
+        <!-- carousel -->
+        <div class="w-full grid grid-cols-1">
+            <div class="owl-carousel top-one owl-theme">
+                <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                    <img src="./image/cloth_man/sl 1.jpg" alt="" class="w-full h-[450px]">
+                    <div class="text-center p-5">
+                        <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Hoodie</p>
+                        <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">600$</p>
+                        <div class=" mt-5 flex gap-3 justify-center">
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        </div>
+                        <button id="buy1" data-micron="flicker" class="buy2 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                    </div>
+                </div>
+                <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                    <img src="./image/cloth_man/sl 2.jpg" alt="" class="w-full h-[450px]">
+                    <div class="text-center p-5">
+                        <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Hoodie</p>
+                        <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">550$</p>
+                        <div class=" mt-5 flex gap-3 justify-center">
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        </div>
+                        <button id="buy1" data-micron="flicker" class="buy2 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                    </div>
+                </div>
+                <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                    <img src="./image/cloth_woman/as 1.jpg" alt="" class="w-full h-[450px]">
+                    <div class="text-center p-5">
+                        <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Hoodie</p>
+                        <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">600$</p>
+                        <div class=" mt-5 flex gap-3 justify-center">
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        </div>
+                        <button id="buy1" data-micron="flicker" class="buy2 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                    </div>
+                </div>
+                <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                    <img src="./image/cloth_woman/as 2.jpg" alt="" class="w-full h-[450px]">
+                    <div class="text-center p-5">
+                        <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Hoodie</p>
+                        <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">550$</p>
+                        <div class=" mt-5 flex gap-3 justify-center">
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        </div>
+                        <button id="buy1" data-micron="flicker" class="buy2 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                    </div>
+                </div>
+                <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                    <img src="./image/cloth_kids/ss 1.jpg" alt="" class="w-full h-[450px]">
+                    <div class="text-center p-5">
+                        <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Hoodie</p>
+                        <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">600$</p>
+                        <div class=" mt-5 flex gap-3 justify-center">
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        </div>
+                        <button id="buy1" data-micron="flicker" class="buy2 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                    </div>
+                </div>
+                <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                    <img src="./image/cloth_kids/ss 2.jpg" alt="" class="w-full h-[450px]">
+                    <div class="text-center p-5">
+                        <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Hoodie</p>
+                        <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">550$</p>
+                        <div class=" mt-5 flex gap-3 justify-center">
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        </div>
+                        <button id="buy1" data-micron="flicker" class="buy2 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- pants -->
+        <div class="w-full grid lg:grid-cols-4 md:grid-cols-2 sm:grid-cols-1 mt-20">
+            <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_man/av b 1.jpg" alt="" class="w-full h-[450px]">
+                <div class="text-center p-5">
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Linen Pant</p>
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">600$</p>
+                    <div class=" mt-5 flex gap-3 justify-center">
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                    </div>
+                    <button id="buy1" data-micron="flicker" class="buy2 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                </div>
+            </div>
+            <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_woman/b 1.jpg" alt="" class="w-full h-[450px]">
+                <div class="text-center p-5">
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Veil</p>
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">100$</p>
+                    <div class=" mt-5 flex gap-3 justify-center">
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                    </div>
+                    <button id="buy1" data-micron="flicker" class="buy2 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                </div>
+            </div>
+            <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_woman/b 2.jpg" alt="" class="w-full h-[450px]">
+                <div class="text-center p-5">
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Veil</p>
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">100$</p>
+                    <div class=" mt-5 flex gap-3 justify-center">
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                    </div>
+                    <button id="buy1" data-micron="flicker" class="buy2 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                </div>
+            </div>
+            <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_kids/v 1.jpg" alt="" class="w-full h-[450px]">
+                <div class="text-center p-5">
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Flare leg</p>
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">300$</p>
+                    <div class=" mt-5 flex gap-3 justify-center">
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                    </div>
+                    <button id="buy1" data-micron="flicker" class="buy2 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                </div>
+            </div>
+        </div>
+        <!-- carousel -->
+        <div class="w-full grid grid-cols-1">
+            <div class="owl-carousel top-one owl-theme">
+                <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_man/slb 1.jpg" alt="" class="w-full h-[450px]">
+                    <div class="text-center p-5">
+                        <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Linen Pant</p>
+                        <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">600$</p>
+                        <div class=" mt-5 flex gap-3 justify-center">
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        </div>
+                        <button id="buy1" data-micron="flicker" class="buy2 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                    </div>
+                </div>
+                <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_man/slb 2.jpg" alt="" class="w-full h-[450px]">
+                    <div class="text-center p-5">
+                        <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Linen Pant</p>
+                        <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">650$</p>
+                        <div class=" mt-5 flex gap-3 justify-center">
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        </div>
+                        <button id="buy1" data-micron="flicker" class="buy2 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                    </div>
+                </div>
+                <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_woman/bs 1.jpg" alt="" class="w-full h-[450px]">
+                    <div class="text-center p-5">
+                        <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Jalabiya</p>
+                        <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">800$</p>
+                        <div class=" mt-5 flex gap-3 justify-center">
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        </div>
+                        <button id="buy1" data-micron="flicker" class="buy2 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                    </div>
+                </div>
+                <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_woman/bs 2.jpg" alt="" class="w-full h-[450px]">
+                    <div class="text-center p-5">
+                        <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Jalabiya</p>
+                        <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">750$</p>
+                        <div class=" mt-5 flex gap-3 justify-center">
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        </div>
+                        <button id="buy1" data-micron="flicker" class="buy2 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                    </div>
+                </div>
+                <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_kids/vs 1.jpg" alt="" class="w-full h-[450px]">
+                    <div class="text-center p-5">
+                        <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Wide leg</p>
+                        <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">300$</p>
+                        <div class=" mt-5 flex gap-3 justify-center">
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        </div>
+                        <button id="buy1" data-micron="flicker" class="buy2 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                    </div>
+                </div>
+                <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_kids/vs 2.jpg" alt="" class="w-full h-[450px]">
+                    <div class="text-center p-5">
+                        <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Wide leg</p>
+                        <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">350$</p>
+                        <div class=" mt-5 flex gap-3 justify-center">
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        </div>
+                        <button id="buy1" data-micron="flicker" class="buy2 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- choose -->
+        <div class="w-full grid lg:grid-cols-4 md:grid-cols-2 sm:grid-cols-1 mt-20">
+            <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_man/av s 1.jpg" alt="" class="w-full h-[450px]">
+                <div class="text-center p-5">
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Leather Boot</p>
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">1200$</p>
+                    <div class=" mt-5 flex gap-3 justify-center">
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                    </div>
+                    <button id="buy1" data-micron="flicker" class="buy2 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                </div>
+            </div>
+            <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_woman/c 1.jpg" alt="" class="w-full h-[450px]">
+                <div class="text-center p-5">
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Pumps</p>
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">500$</p>
+                    <div class=" mt-5 flex gap-3 justify-center">
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                    </div>
+                    <button id="buy1" data-micron="flicker" class="buy2 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                </div>
+            </div>
+            <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_kids/z 1.jpg" alt="" class="w-full h-[450px]">
+                <div class="text-center p-5">
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Shoes</p>
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">450$</p>
+                    <div class=" mt-5 flex gap-3 justify-center">
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                    </div>
+                    <button id="buy1" data-micron="flicker" class="buy2 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                </div>
+            </div>
+            <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_kids/z 2.jpg" alt="" class="w-full h-[450px]">
+                <div class="text-center p-5">
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Shoes</p>
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">400$</p>
+                    <div class=" mt-5 flex gap-3 justify-center">
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                    </div>
+                    <button id="buy1" data-micron="flicker" class="buy2 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                </div>
+            </div>
+        </div>
+        <!-- carousel -->
+        <div class="w-full grid grid-cols-1">
+            <div class="owl-carousel top-one owl-theme">
+                <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_man/slc 1.jpg" alt="" class="w-full h-[450px]">
+                    <div class="text-center p-5">
+                        <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Leather Boot</p>
+                        <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">1200$</p>
+                        <div class=" mt-5 flex gap-3 justify-center">
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        </div>
+                        <button id="buy1" data-micron="flicker" class="buy2 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                    </div>
+                </div>
+                <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_man/slc 2.jpg" alt="" class="w-full h-[450px]">
+                    <div class="text-center p-5">
+                        <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Leather Boot</p>
+                        <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">1000$</p>
+                        <div class=" mt-5 flex gap-3 justify-center">
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        </div>
+                        <button id="buy1" data-micron="flicker" class="buy2 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                    </div>
+                </div>
+                <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_kids/zs 1.jpg" alt="" class="w-full h-[450px]">
+                    <div class="text-center p-5">
+                        <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Shoes</p>
+                        <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">400$</p>
+                        <div class=" mt-5 flex gap-3 justify-center">
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        </div>
+                        <button id="buy1" data-micron="flicker" class="buy2 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                    </div>
+                </div>
+                <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_kids/zs 2.jpg" alt="" class="w-full h-[450px]">
+                    <div class="text-center p-5">
+                        <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Shoes</p>
+                        <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">450$</p>
+                        <div class=" mt-5 flex gap-3 justify-center">
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        </div>
+                        <button id="buy1" data-micron="flicker" class="buy2 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                    </div>
+                </div>
+                <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_woman/cs 1.jpg" alt="" class="w-full h-[450px]">
+                    <div class="text-center p-5">
+                        <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Loafer</p>
+                        <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">900$</p>
+                        <div class=" mt-5 flex gap-3 justify-center">
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        </div>
+                        <button id="buy1" data-micron="flicker" class="buy2 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                    </div>
+                </div>
+                <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_woman/cs 2.jpg" alt="" class="w-full h-[450px]">
+                    <div class="text-center p-5">
+                        <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Loafer</p>
+                        <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">950$</p>
+                        <div class=" mt-5 flex gap-3 justify-center">
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                            <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        </div>
+                        <button id="buy1" data-micron="flicker" class="buy2 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- offer 50% -->
+    <section class=" mt-20" id="sic3">
+        <div class="w-full grid lg:grid-cols-3 md:grid-cols-3 sm:grid-cols-1">
+            <div class="w-full"></div>
+            <div class="w-full flex justify-center">
+                <img src="./image/offer_50.png" alt="" class="w-[80%] h-[300px]" id="model">
+            </div>
+            <div class="w-full"></div>
+        </div>
+    </section>
+    <section class="w-full p-2 bg-[#efeae4] mt-20 pointer-events-none select-none opacity-50" id="part2">
+        <div class="w-full text-center mt-2">
+            <p class="text-3xl" style="  font-family: 'Epunda Slab', serif;"><span class="text-red-600" style="  font-family: 'Story Script', sans-serif;">50%</span> off offer</p>
+            <p class="text-3xl" style="  font-family: 'Epunda Slab', serif;">Only one piece is available.</p>
+            <div>
+                <p class="text-3xl" style="  font-family: 'Epunda Slab', serif;">Purchases : <span class="text-red-600" id="acount3">0</span></p>
+            </div>
+        </div>
+        <div class="w-full grid lg:grid-cols-4 md:grid-cols-2 sm:grid-cols-1">
+            <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_man/a1_50.jpg" alt="" class="w-full h-[450px]">
+                <div class="text-center p-5">
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Full outfit</p>
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">500$ <span><del class="text-red-600"> 1000$</del></span></p>
+                    <div class=" mt-5 flex gap-3 justify-center">
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                    </div>
+                    <button id="buy1" data-micron="flicker" class="buy3 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                </div>
+            </div>
+            <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_man/a2_50.jpg" alt="" class="w-full h-[450px]">
+                <div class="text-center p-5">
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Full outfit</p>
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">450$ <span><del class="text-red-600"> 900$</del></span></p>
+                    <div class=" mt-5 flex gap-3 justify-center">
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                    </div>
+                    <button id="buy3" data-micron="flicker" class="buy3 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                </div>
+            </div>
+            <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_man/a5_50.jpg" alt="" class="w-full h-[450px]">
+                <div class="text-center p-5">
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Full outfit</p>
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">400$ <span><del class="text-red-600"> 800$</del></span></p>
+                    <div class=" mt-5 flex gap-3 justify-center">
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                    </div>
+                    <button id="buy3" data-micron="flicker" class="buy3 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                </div>
+            </div>
+            <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_man/a6_50.jpg" alt="" class="w-full h-[450px]">
+                <div class="text-center p-5">
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Full outfit</p>
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">650$ <span><del class="text-red-600"> 1300$</del></span></p>
+                    <div class=" mt-5 flex gap-3 justify-center">
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                    </div>
+                    <button id="buy3" data-micron="flicker" class="buy3 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                </div>
+            </div>
+            <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_kids/k1_50.jpg" alt="" class="w-full h-[450px]">
+                <div class="text-center p-5">
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Full outfit</p>
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">600$ <span><del class="text-red-600"> 1000$</del></span></p>
+                    <div class=" mt-5 flex gap-3 justify-center">
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                    </div>
+                    <button id="buy1" data-micron="flicker" class="buy3 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                </div>
+            </div>
+            <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_kids/k2_50.jpg" alt="" class="w-full h-[450px]">
+                <div class="text-center p-5">
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Full outfit</p>
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">450$ <span><del class="text-red-600"> 900$</del></span></p>
+                    <div class=" mt-5 flex gap-3 justify-center">
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                    </div>
+                    <button id="buy3" data-micron="flicker" class="buy3 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                </div>
+            </div>
+            <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_kids/k6_50.jpg" alt="" class="w-full h-[450px]">
+                <div class="text-center p-5">
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Full outfit</p>
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">550$ <span><del class="text-red-600"> 1100$</del></span></p>
+                    <div class=" mt-5 flex gap-3 justify-center">
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                    </div>
+                    <button id="buy3" data-micron="flicker" class="buy3 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                </div>
+            </div>
+            <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_kids/k8_50.jpg" alt="" class="w-full h-[450px]">
+                <div class="text-center p-5">
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Full outfit</p>
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">500$ <span><del class="text-red-600"> 1000$</del></span></p>
+                    <div class=" mt-5 flex gap-3 justify-center">
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                    </div>
+                    <button id="buy3" data-micron="flicker" class="buy3 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                </div>
+            </div>
+            <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_woman/1_50.png" alt="" class="w-full h-[450px]">
+                <div class="text-center p-5">
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Full outfit</p>
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">500$ <span><del class="text-red-600"> 1000$</del></span></p>
+                    <div class=" mt-5 flex gap-3 justify-center">
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                    </div>
+                    <button id="buy1" data-micron="flicker" class="buy3 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                </div>
+            </div>
+            <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_woman/2_50.png" alt="" class="w-full h-[450px]">
+                <div class="text-center p-5">
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Full outfit</p>
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">450$ <span><del class="text-red-600"> 900$</del></span></p>
+                    <div class=" mt-5 flex gap-3 justify-center">
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                    </div>
+                    <button id="buy3" data-micron="flicker" class="buy3 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                </div>
+            </div>
+            <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_woman/6_50.jpg" alt="" class="w-full h-[450px]">
+                <div class="text-center p-5">
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Full outfit</p>
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">600$ <span><del class="text-red-600"> 1200$</del></span></p>
+                    <div class=" mt-5 flex gap-3 justify-center">
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                    </div>
+                    <button id="buy3" data-micron="flicker" class="buy3 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                </div>
+            </div>
+            <div class="w-[95%] m-auto border-x-4 border-y-2 border-black rounded-3xl text-center overflow-hidden mt-5">
+                <img src="./image/cloth_woman/7_50.jpg" alt="" class="w-full h-[450px]">
+                <div class="text-center p-5">
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">Full outfit</p>
+                    <p class="m-auto mt-2 text-2xl" style="  font-family: 'Epunda Slab', serif;">500$ <span><del class="text-red-600"> 1000$</del></span></p>
+                    <div class=" mt-5 flex gap-3 justify-center">
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                        <i class="fa-solid fa-star w-[30px] h-[30px] text-yellow-400"></i>
+                    </div>
+                    <button id="buy3" data-micron="flicker" class="buy3 w-[150px] p-2 bg-black text-[#efeae4] mt-5 rounded-2xl">Buy Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- communication -->
+    <section id="BOX4" class="w-full mt-[150px] p-5 bg-[#efeae4]">
+        <h1 class="text-black text-3xl text-center" style="  font-family: 'Story Script', sans-serif;">communication</h1>
+        <div class="w-full grid lg:grid-cols-4 md:grid-cols-2 sm:grid-cols-1 items-center text-center mt-10">
+            <div id="animi1" class="w-[90%]  h-[300px] border-4 border-[#9f9891] rounded-xl m-auto p-4 mt-5">
+                <p class="text-2xl mt-3" style="  font-family: 'Epunda Slab', serif;">WhatsApp</p>
+                <i class="fa-brands fa-whatsapp w-[50px] h-[50px] mt-2"></i>
+                <p class="text-2xl mt-5" style="  font-family: 'Epunda Slab', serif;">+020 101245654</p>
+                <p class="text-2xl mt-5" style="  font-family: 'Epunda Slab', serif;">+020 121245654</p>
+                <p class="text-2xl mt-5" style="  font-family: 'Epunda Slab', serif;">+020 111245654</p>
+            </div>
+            <div id="animi2" class="w-[90%] h-[300px] border-4 border-[#9f9891] rounded-xl m-auto p-2 mt-5">
+                <p class="text-2xl mt-3" style="  font-family: 'Epunda Slab', serif;">Telegram</p>
+                <i class="fa-brands fa-telegram w-[50px] h-[50px] mt-2"></i>
+                <p class="text-2xl mt-5" style="  font-family: 'Epunda Slab', serif;">+020 101245654</p>
+                <p class="text-2xl mt-5" style="  font-family: 'Epunda Slab', serif;">+020 121245654</p>
+                <p class="text-2xl mt-5" style="  font-family: 'Epunda Slab', serif;">+020 111245654</p>
+            </div>
+            <div id="animi1" class="w-[90%] h-[300px] border-4 border-[#9f9891] rounded-xl m-auto p-2 mt-5">
+                <p class="text-2xl mt-3" style="  font-family: 'Epunda Slab', serif;">Facebook</p>
+                <p class="text-1xl mt-2" style="  font-family: 'Epunda Slab', serif;">(Messenger)</p>
+                <i class="fa-brands fa-facebook-messenger w-[50px] h-[50px] mt-2"></i>
+                <form>
+                    <input type="text" id="messengerCont" class="w-[90%] p-2 outline-none border-2 border-gray-700 text-center rounded-xl mt-5 focus:border-4 focus:border-[#9f9891]" placeholder="Write Your message" required>
+                    <button type="submit" id="messenger" data-micron="jerk" class="w-[120px] h-[40px] rounded-xl bg-black border-4 border-[#9f9891] text-white mt-5">Send</button>
+                </form>
+            </div>
+            <div id="animi2" class="w-[90%] h-[300px] border-4 border-[#9f9891] rounded-xl m-auto p-2 mt-5">
+                <p class="text-3xl mt-3" style="  font-family: 'Epunda Slab', serif;"><span class=" text-blue-600">G</span><span class=" text-red-600">o</span><span class=" text-orange-500">o</span><span class=" text-blue-600">g</span><span class=" text-green-600">l</span><span class=" text-red-600">e</span></p>
+                <i class="fa-brands fa-google w-[50px] h-[50px] mt-2"></i>
+                <form>
+                    <input type="email" id="googleEmail" class="w-[90%] p-2 outline-none border-2 border-gray-700 text-center rounded-xl mt-4 focus:border-4 focus:border-[#9f9891]" placeholder="Write Your Email" required>
+                    <input type="text" id="googleCont" class="w-[90%] p-2 outline-none border-2 border-gray-700 text-center rounded-xl mt-2 focus:border-4 focus:border-[#9f9891]" placeholder="Write Your message" required>
+                    <button type="submit" id="Google" data-micron="jerk" class="w-[120px] h-[40px] rounded-xl bg-black border-4 border-[#9f9891] text-white mt-3">Send</button>
+                </form>            
+            </div>
+        </div>
+        <h1 class="text-black text-3xl text-center mt-10" style="  font-family: 'Story Script', sans-serif;">Location</h1>
+        <iframe id="animi1" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d51989.03098777771!2d31.424039394916118!3d31.04137960553147!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14f79db7a9053547%3A0xf8dab3bbed766c97!2z2KfZhNmF2YbYtdmI2LHYqdiMINin2YTZhdmG2LXZiNix2KkgKNmC2LPZhSAyKdiMINin2YTZhdmG2LXZiNix2KnYjCDZhdit2KfZgdi42Kkg2KfZhNiv2YLZh9mE2YrYqQ!5e1!3m2!1sar!2seg!4v1757964024495!5m2!1sar!2seg" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="mt-7 border-4 border-[#9f9891] m-auto rounded-2xl w-[90%] h-[550px]"></iframe>
+    </section>
+    
+
+    <footer class="w-full mt-20">
+        <div class="w-full bg-black">
+            <marquee class="w-full p-2 bg-black text-white hidden" id="InfoProg" behavior="" direction="right"><p id="ProgInfo" class="text-3xl mt-1" style="  font-family: 'Epunda Slab', serif;">Front-End Developer</p></marquee>
+        </div>
+        <div class="w-full text-center bg-black p-2 flex gap-3 justify-center">
+            <button id="showInfo2" class="duration-300 rotate-180"><i class="fa-solid fa-play w-[30px] h-[30px] text-red-600"></i></button>
+            <h1 class="text-2xl text-white" style="  font-family: 'Story Script', sans-serif;">Abdelkader Mahmoud</h1>
+            <button id="showInfo" class="duration-300"><i class="fa-solid fa-play w-[30px] h-[30px] text-red-600"></i></button>
+        </div>
+        <div class="w-full text-center bg-black p-2 hidden" id="MyInfo">
+            <div class="w-[90%] bg-white p-2 rounded-full flex justify-around m-auto">
+                <a href="https://web.facebook.com/abdelkader.el.shehawy.2025" title="Facebook" target="_blank"><i class="fa-brands fa-facebook w-[50px] h-[50px] text-blue-900 mt-1 hover:scale-125 duration-200"></i></a>
+                <a href="https://www.linkedin.com/in/abdelkader-mahmoud-921805303/" title="LinkedIn" target="_blank"><i class="fa-brands fa-linkedin w-[50px] h-[50px] text-blue-800 mt-1 hover:scale-125 duration-200"></i></a>
+                <a href="https://github.com/Abdelkader-programmer" title="Github" target="_blank"><i class="fa-brands fa-github w-[50px] h-[50px] text-gray-900 mt-1 hover:scale-125 duration-200"></i></a>
+                <a href="https://www.instagram.com/bboddaa9098/profilecard/?igsh=ZXhqcmM4MGxvcXcw" title="Instagram" target="_blank"><i class="fa-brands fa-instagram w-[50px] h-[50px] text-red-600 mt-1 hover:scale-125 duration-200"></i></a>
+            </div>
+        </div>
+        <div class="w-full bg-black">
+            <marquee class="w-full p-2 bg-black text-white" behavior="" direction="right"><p class="text-3xl mt-1" style="  font-family: 'Epunda Slab', serif;">Don't miss the offer</p></marquee>
+        </div>
+        <div class="w-full bg-[#efeae4] p-3 border-b-4 border-black">
+            <p class="text-center text-black text-xl" style="  font-family: 'Epunda Slab', serif;">At <span class=" text-3xl" style="font-family: 'Story Script', sans-serif;">Modeluxe</span>, we believe fashion is more than clothing . it’s a lifestyle. Our designs combine elegance, comfort, and modern trends to bring you the best of both worlds. From everyday essentials to standout pieces, we’ve got something for every occasion. Step into Modeluxe and experience confidence, style, and luxury in every detail.</p>
+        </div>
+        <div class="w-full bg-[#c6bcb3] p-3 border-b-4 border-black">
+            <p class="text-center text-black text-xl" style="  font-family: 'Epunda Slab', serif;" ><span class=" text-3xl" style="font-family: 'Story Script', sans-serif;">Modeluxe</span> brings you luxury fashion with prices you’ll love. Enjoy exclusive discounts on our latest collections, designed to keep you stylish without compromise. From casual looks to elegant outfits, there’s never been a better time to upgrade your wardrobe. Shop now at Modeluxe and embrace elegance with unbeatable offers.</p>
+        </div>
+        <div class="w-full bg-[#9f9891] p-3 border-b-4">
+            <div class="w-full flex gap-6 justify-center mt-5">
+                <a href="#f" title="Facebook" class="hover:scale-125 duration-200"><i class="fa-brands fa-facebook w-[45px] h-[45px] text-black"></i></a>
+                <a href="#g" title="Google" class="hover:scale-125 duration-200"><i class="fa-brands fa-google w-[30px] h-[30px] p-2 bg-black text-white rounded-full"></i></a>
+                <a href="#t" title="Twitter" class="hover:scale-125 duration-200"><i class="fa-brands fa-twitter w-[30px] h-[32px] p-2 bg-black text-[#9f9891] rounded-full"></i></a>
+                <a href="#w" title="WhatsApp" class="hover:scale-125 duration-200"><i class="fa-brands fa-whatsapp w-[35px] h-[35px] p-2 bg-black text-white  rounded-full"></i></a>
+                <a href="#t" title="Telegram" class="hover:scale-125 duration-200"><i class="fa-brands fa-telegram w-[50px] h-[50px] text-black"></i></a>
+            </div>
+            <div class="mt-5 text-center">
+                <p id="gift" class="text-black text-xl font-bold" style="  font-family: 'Epunda Slab', serif;">Don't forget your Present</p>
+            </div>
+            <div class="w-full p-3 text-center mt-3"><a href="#"><i class="fa-solid fa-hand-point-up w-[80px] h-[80px] text-black"></i></a></div>
+        </div>
+        <div class="w-full text-center"><a href="index.html" style="  font-family: 'Epunda Slab', serif;">Bart of <span style="font-family: 'Story Script', sans-serif;">ModeLuxe</span></a></div>
+    </footer>
+
+    <script src="./jquery-3.7.1.min.js"></script>
+    <script src="./js/owl.carousel.js"></script>
+    <script src="./js/owl.carousel.min.js"></script>
+    <script src="./all.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/tw-elements/js/tw-elements.umd.min.js"></script>
+    <script src="./man.js"></script>
+</body>
+</html>
